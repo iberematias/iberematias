@@ -31,7 +31,7 @@ Desde 2002 com Transformação Digital, Automação Industrial, Eficiência Ener
 - **CLP:** Siemens S7-1200, Schneider Modicon (TSX, M340, Twido), Allen-Bradley ControlLogix e CompactLogix, ABB
 - **Programação de CLP e comunicação:** RSLogix 500/5000, RSLinx, TwidoSoft, PL7 Pro
 - **Supervisão e IHM:** Ignition, InTouch, Vijeo Citect, Eclipse E3, P-CIM, RSView32, FactoryTalk View, Vijeo Designer, XBTL-1000, Magelis
-- **Linguagens e desenvolvimento:** Java, Python, PHP, Tcl, NetBeans
+- **Linguagens e desenvolvimento:** Java, Python, PHP, Tcl
 - **Bancos de dados:** PostgreSQL, MySQL, Microsoft SQL Server
 - **Sistemas corporativos:** Oracle E-Business Suite, TOTVS Microsiga
 - **Infraestrutura:** Linux, Windows Server, Azure
