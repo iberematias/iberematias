@@ -31,10 +31,9 @@ Desde 2002 com Transformação Digital, Automação Industrial, Eficiência Ener
 <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="44" height="44" alt=""><br><sub>Android</sub></td>
 <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" height="44" alt=""><br><sub>Python</sub></td>
 <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="44" height="44" alt=""><br><sub>PHP</sub></td>
+<td align="center" width="96"><a href="https://www.tcl-lang.org"><img src="https://www.tcl-lang.org/image/Tcl9LogoFinal" width="88" height="44" alt=""></a><br><sub>Tcl/Tk</sub></td>
 </tr>
 </table>
-
-![Tcl](https://img.shields.io/badge/Tcl-30363d?style=for-the-badge)
 
 ### Bancos de dados
 
