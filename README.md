@@ -8,7 +8,7 @@ Desde 2002 com Transformação Digital, Automação Industrial, Eficiência Ener
 
 **Medir → Controlar → Supervisionar → Decidir**
 
-➡️ **[Veja os 30 projetos](https://iberematias.github.io/)**
+➡️ **[Veja os 31 projetos](https://iberematias.github.io/)**
 
 ## Projetos em destaque
 
@@ -16,7 +16,7 @@ Desde 2002 com Transformação Digital, Automação Industrial, Eficiência Ener
 - **Vale** (desde 2022): gestão de fluidos (SGF), otimização de comboios (SOC), gestão de amostras de óleo (SGA), migração para Azure e Mine Tracking
 - **Saint-Gobain**: automação de quatro unidades de fabricação e supervisório da Maker 5
 - **M. Dias Branco**: subestação de 69 kV, transporte automático de caixas e tancagem de óleo
-- **Lumen**: software de gerenciamento de energias (2007 – 2016)
+- **Lumen**: software de gerenciamento de energias (2010 – atual)
 
 ## Alguns números
 
